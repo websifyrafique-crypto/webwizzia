@@ -325,9 +325,9 @@ export function Home() {
 
           <div className="grid gap-8 md:grid-cols-3">
             {[
-              { name: "Ali Raza", role: "CEO, TechStore", review: "Webwizia transformed our online presence. Their team is professional, creative and delivers outstanding results." },
-              { name: "Sana Khan", role: "Marketing Manager", review: "Excellent communication and amazing support. Our website traffic increased significantly after SEO work." },
-              { name: "Usman Malik", role: "Founder, Trendify", review: "The e-commerce website they built for us is fast, secure and user-friendly. Highly recommended!" }
+              { name: "Ali Raza", role: "CEO, TechStore", review: "Webwizia transformed our online presence. Their team is professional, creative and delivers outstanding results.", img: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" },
+              { name: "Sana Khan", role: "Marketing Manager", review: "Excellent communication and amazing support. Our website traffic increased significantly after SEO work.", img: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" },
+              { name: "Usman Malik", role: "Founder, Trendify", review: "The e-commerce website they built for us is fast, secure and user-friendly. Highly recommended!", img: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" }
             ].map((testimonial, idx) => (
               <div key={idx} className="rounded-2xl border border-slate-100 bg-white p-8 shadow-sm">
                 <div className="flex gap-1 mb-6 text-amber-400">
@@ -335,9 +335,7 @@ export function Home() {
                 </div>
                 <p className="mb-8 text-slate-600 italic leading-relaxed">"{testimonial.review}"</p>
                 <div className="flex items-center gap-4">
-                  <div className="h-12 w-12 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 font-bold text-lg">
-                    {testimonial.name.charAt(0)}
-                  </div>
+                  <img src={testimonial.img} alt={testimonial.name} className="h-12 w-12 rounded-full object-cover ring-2 ring-blue-50" />
                   <div>
                     <h4 className="font-bold text-slate-900">{testimonial.name}</h4>
                     <p className="text-sm text-slate-500">{testimonial.role}</p>
