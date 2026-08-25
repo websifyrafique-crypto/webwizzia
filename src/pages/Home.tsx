@@ -238,18 +238,18 @@ export function Home() {
       </section>
 
       {/* 6. OUR PROCESS */}
-      <section className="bg-slate-900 py-20 lg:py-28 text-white">
+      <section className="bg-slate-50 py-20 lg:py-28">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-16">
-            <p className="text-sm font-bold tracking-widest text-blue-400 uppercase mb-3">How We Work</p>
-            <h2 className="text-3xl font-extrabold text-white sm:text-4xl">
+            <p className="text-sm font-bold tracking-widest text-blue-600 uppercase mb-3">How We Work</p>
+            <h2 className="text-3xl font-extrabold text-slate-900 sm:text-4xl">
               Our 4-Step Process
             </h2>
           </div>
 
           <div className="grid gap-12 md:grid-cols-4 relative">
             {/* Connecting Line */}
-            <div className="hidden md:block absolute top-12 left-[10%] right-[10%] h-0.5 bg-slate-800" />
+            <div className="hidden md:block absolute top-12 left-[10%] right-[10%] h-0.5 bg-slate-200" />
             
             {[
               { num: "01", title: "Discover", desc: "Understand the client's business, goals, audience and requirements." },
@@ -258,11 +258,11 @@ export function Home() {
               { num: "04", title: "Grow", desc: "Optimize performance, SEO and user experience for continuous growth." }
             ].map((step, idx) => (
               <div key={idx} className="relative text-center">
-                <div className="mx-auto mb-6 flex h-24 w-24 items-center justify-center rounded-full border-4 border-slate-900 bg-blue-600 shadow-xl z-10 relative">
+                <div className="mx-auto mb-6 flex h-24 w-24 items-center justify-center rounded-full border-4 border-white bg-blue-600 shadow-xl z-10 relative">
                   <span className="text-2xl font-bold text-white">{step.num}</span>
                 </div>
-                <h3 className="mb-3 text-xl font-bold text-white">{step.title}</h3>
-                <p className="text-sm text-slate-400 leading-relaxed max-w-[250px] mx-auto">
+                <h3 className="mb-3 text-xl font-bold text-slate-900">{step.title}</h3>
+                <p className="text-sm text-slate-600 leading-relaxed max-w-[250px] mx-auto">
                   {step.desc}
                 </p>
               </div>
@@ -342,33 +342,6 @@ export function Home() {
                 </div>
               </div>
             ))}
-          </div>
-        </div>
-      </section>
-
-      {/* 9. CTA SECTION */}
-      <section className="bg-blue-600 py-20 relative overflow-hidden">
-        <div className="absolute top-0 right-0 -mr-20 -mt-20 h-96 w-96 rounded-full bg-blue-500/50 blur-3xl"></div>
-        <div className="absolute bottom-0 left-0 -ml-20 -mb-20 h-96 w-96 rounded-full bg-blue-700/50 blur-3xl"></div>
-        
-        <div className="relative mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
-          <h2 className="text-3xl font-extrabold text-white sm:text-4xl lg:text-5xl mb-6">
-            Ready to Build Your Digital Success?
-          </h2>
-          <p className="text-lg text-blue-100 mb-10 max-w-2xl mx-auto">
-            Let's turn your ideas into a powerful digital experience that helps your business grow.
-          </p>
-          <div className="flex flex-col sm:flex-row justify-center gap-4">
-            <Link to="/contact">
-              <Button size="lg" className="bg-white text-blue-600 hover:bg-slate-50 border-none w-full sm:w-auto shadow-lg">
-                Get a Free Quote
-              </Button>
-            </Link>
-            <Link to="/contact">
-              <Button size="lg" variant="outline" className="text-white border-white hover:bg-white/10 w-full sm:w-auto">
-                Contact Us
-              </Button>
-            </Link>
           </div>
         </div>
       </section>
