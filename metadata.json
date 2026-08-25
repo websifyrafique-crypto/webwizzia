@@ -1,0 +1,8 @@
+{
+  "name": "Webwizia Agency",
+  "description": "Professional digital marketing agency website for Webwizia, offering Web Design, SEO, Web Development, and E-commerce solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
