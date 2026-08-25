@@ -6,27 +6,6 @@ import { Button } from "@/components/ui/Button";
 export function Footer() {
   return (
     <footer className="bg-blue-900 text-blue-100">
-      {/* Newsletter Section */}
-      <div className="border-b border-blue-800 bg-blue-950/20">
-        <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
-          <div className="flex flex-col items-center justify-between gap-6 md:flex-row">
-            <div className="max-w-xl text-center md:text-left">
-              <h3 className="text-2xl font-bold text-white">Subscribe to Our Newsletter</h3>
-              <p className="mt-2 text-blue-200">Get the latest digital marketing insights, tips, and updates delivered to your inbox.</p>
-            </div>
-            <form className="flex w-full max-w-md items-center gap-2" onSubmit={(e) => e.preventDefault()}>
-              <input
-                type="email"
-                placeholder="Enter your email address"
-                className="w-full rounded-full bg-blue-950/50 px-5 py-3 text-white placeholder-blue-300 outline-none ring-1 ring-blue-700 focus:ring-white"
-                required
-              />
-              <Button type="submit" className="shrink-0 bg-white text-blue-900 hover:bg-blue-50">Subscribe</Button>
-            </form>
-          </div>
-        </div>
-      </div>
-
       {/* Main Footer */}
       <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-12 md:grid-cols-2 lg:grid-cols-4">

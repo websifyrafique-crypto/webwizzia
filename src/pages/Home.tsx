@@ -4,6 +4,8 @@ import { ArrowRight, Monitor, Search, Code, ShoppingCart, CheckCircle2, BarChart
 import { Button } from "@/components/ui/Button";
 import { SEO } from "@/components/ui/SEO";
 
+import webDesignBlogImg from "@/assets/images/web_design_blog_image_1787676793473.jpg";
+
 export function Home() {
   return (
     <>
@@ -238,18 +240,19 @@ export function Home() {
       </section>
 
       {/* 6. OUR PROCESS */}
-      <section className="bg-slate-50 py-20 lg:py-28">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <section className="bg-blue-600 py-20 lg:py-28 relative overflow-hidden">
+        <div className="absolute top-0 right-0 -mr-20 -mt-20 h-64 w-64 rounded-full bg-blue-500/50 blur-3xl"></div>
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="text-center max-w-3xl mx-auto mb-16">
-            <p className="text-sm font-bold tracking-widest text-blue-600 uppercase mb-3">How We Work</p>
-            <h2 className="text-3xl font-extrabold text-slate-900 sm:text-4xl">
+            <p className="text-sm font-bold tracking-widest text-blue-100 uppercase mb-3">How We Work</p>
+            <h2 className="text-3xl font-extrabold text-white sm:text-4xl">
               Our 4-Step Process
             </h2>
           </div>
 
           <div className="grid gap-12 md:grid-cols-4 relative">
             {/* Connecting Line */}
-            <div className="hidden md:block absolute top-12 left-[10%] right-[10%] h-0.5 bg-slate-200" />
+            <div className="hidden md:block absolute top-12 left-[10%] right-[10%] h-0.5 bg-blue-400/50" />
             
             {[
               { num: "01", title: "Discover", desc: "Understand the client's business, goals, audience and requirements." },
@@ -258,11 +261,11 @@ export function Home() {
               { num: "04", title: "Grow", desc: "Optimize performance, SEO and user experience for continuous growth." }
             ].map((step, idx) => (
               <div key={idx} className="relative text-center">
-                <div className="mx-auto mb-6 flex h-24 w-24 items-center justify-center rounded-full border-4 border-white bg-blue-600 shadow-xl z-10 relative">
-                  <span className="text-2xl font-bold text-white">{step.num}</span>
+                <div className="mx-auto mb-6 flex h-24 w-24 items-center justify-center rounded-full border-4 border-blue-600 bg-white shadow-xl z-10 relative">
+                  <span className="text-2xl font-bold text-blue-600">{step.num}</span>
                 </div>
-                <h3 className="mb-3 text-xl font-bold text-slate-900">{step.title}</h3>
-                <p className="text-sm text-slate-600 leading-relaxed max-w-[250px] mx-auto">
+                <h3 className="mb-3 text-xl font-bold text-white">{step.title}</h3>
+                <p className="text-sm text-blue-100 leading-relaxed max-w-[250px] mx-auto">
                   {step.desc}
                 </p>
               </div>
@@ -358,7 +361,7 @@ export function Home() {
 
           <div className="grid gap-8 md:grid-cols-3">
             {[
-              { title: "How Professional Web Design Can Help Your Business Grow", cat: "Web Design", date: "Oct 12, 2026", img: "https://images.unsplash.com/photo-1507238692062-5e042208117c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" },
+              { title: "How Professional Web Design Can Help Your Business Grow", cat: "Web Design", date: "Oct 12, 2026", img: webDesignBlogImg },
               { title: "Why SEO Is Important for Small Businesses", cat: "SEO", date: "Oct 05, 2026", img: "https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" },
               { title: "Website Development Trends Businesses Should Know", cat: "Development", date: "Sep 28, 2026", img: "https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" }
             ].map((post, idx) => (
